@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "3pjOpvnzSvY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\RC_Student_lab\\source\\repos\\CyberSecurityBot\\CyberSecurityBot.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\RC_Student_lab\\.nuget\\packages\\microsoft.netcore.platforms\\3.1.0\\microsoft.netcore.platforms.3.1.0.nupkg.sha512",
+    "C:\\Users\\RC_Student_lab\\.nuget\\packages\\system.runtime.windowsruntime\\4.7.0\\system.runtime.windowsruntime.4.7.0.nupkg.sha512",
+    "C:\\Users\\RC_Student_lab\\.nuget\\packages\\system.runtime.windowsruntime.ui.xaml\\4.7.0\\system.runtime.windowsruntime.ui.xaml.4.7.0.nupkg.sha512",
+    "C:\\Users\\RC_Student_lab\\.nuget\\packages\\system.windows.extensions\\10.0.0-preview.2.25163.2\\system.windows.extensions.10.0.0-preview.2.25163.2.nupkg.sha512"
+  ],
+  "logs": []
+}
